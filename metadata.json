@@ -1,0 +1,6 @@
+{
+  "name": "My Bikes Website",
+  "description": "My Bikes Website - Premium Motorcycle Showroom and Inventory Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
